@@ -7,7 +7,7 @@ You are a bat in a dark cave. You cannot see the walls until you ping.
 Steer carefully, use your pings wisely, and reach the exit!
 
 ## Play now
-https://shreyathaware123.github.io/echo-bat/
+https://shreyathaware123.github.io/echo-bat-game/
 
 Tip: add it to your home screen and it works like an app, even offline.
 
